@@ -19,7 +19,7 @@ jobs:
   keep-scheduled-workflow-activity:
     needs: cmp
     if: needs.cmp.outputs.changed == 'false'
-    uses: WaterLemons2k/scheduled-workflow-activity-action/.github/workflows/reusable.yml@v1
+    uses: WaterLemons2k/scheduled-workflow-activity-action/.github/workflows/reusable.yml@v2
 
   git:
     needs: cmp
