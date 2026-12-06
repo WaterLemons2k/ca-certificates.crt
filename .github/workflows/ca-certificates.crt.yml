@@ -12,7 +12,7 @@ jobs:
       pre: |
         echo 'deb [trusted=yes] http://deb.debian.org/debian/ testing main' | sudo tee /etc/apt/sources.list
         sudo apt-get update
-      new: $(sudo apt-get install ca-certificates | awk '/G/ {print $7}')
+      new: $(sudo apt-get install -t testing ca-certificates | awk '/G/ {print $7}')
       artifact-name: crt
       artifact-path: /etc/ssl/certs/ca-certificates.crt
 
