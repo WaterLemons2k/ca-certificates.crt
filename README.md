@@ -1,5 +1,5 @@
 # ca-certificates.crt
 CA certificates file  
-Version: 20261123
+Version: 
 
 [ca-certificates.crt](ca-certificates.crt)
